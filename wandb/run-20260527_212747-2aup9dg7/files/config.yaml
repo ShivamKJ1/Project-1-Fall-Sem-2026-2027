@@ -1,0 +1,92 @@
+_wandb:
+    value:
+        cli_version: 0.27.0
+        e:
+            kelde36af78suveq1w8k14ie3urdhxoo:
+                codePath: c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\week4_main_model_training.ipynb
+                codePathLocal: week4_main_model_training.ipynb
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "1022987595776"
+                        used: "339366830080"
+                email: shivam.work166@gmail.com
+                executable: c:\Users\shiva\AppData\Local\Programs\Python\Python311\python.exe
+                git:
+                    commit: 5515799354fdf301fa6b5395d5e6f8cc34034637
+                    remote: https://github.com/ShivamKJ1/Project-1-Fall-Sem-2026-2027.git
+                gpu: NVIDIA GeForce RTX 4050 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 2560
+                      memoryTotal: "6439305216"
+                      name: NVIDIA GeForce RTX 4050 Laptop GPU
+                      uuid: GPU-c9ae90f3-da4b-71a7-70a4-5d552b87030d
+                host: LAPTOP-M4SC0Q3S
+                memory:
+                    total: "16390533120"
+                os: Windows-10-10.0.26200-SP0
+                program: c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\week4_main_model_training.ipynb
+                python: CPython 3.11.0
+                root: c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027
+                startedAt: "2026-05-27T15:57:47.453626Z"
+                writerId: kelde36af78suveq1w8k14ie3urdhxoo
+        m: []
+        python_version: 3.11.0
+        t:
+            "1":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 6
+                - 11
+                - 41
+                - 49
+                - 53
+                - 71
+                - 106
+            "2":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 6
+                - 11
+                - 41
+                - 49
+                - 53
+                - 71
+                - 106
+            "3":
+                - 2
+                - 16
+            "4": 3.11.0
+            "5": 0.27.0
+            "6": 4.52.3
+            "8":
+                - 1
+                - 2
+                - 3
+            "10":
+                - 20
+            "12": 0.27.0
+            "13": windows-amd64
+device:
+    value: cuda
+lstm_horizon:
+    value: 1
+lstm_seq_len:
+    value: 30
+seed:
+    value: 42
+xgb_best_params:
+    value:
+        colsample_bytree: 0.8
+        learning_rate: 0.03
+        max_depth: 4
+        n_estimators: 500
+        subsample: 0.8

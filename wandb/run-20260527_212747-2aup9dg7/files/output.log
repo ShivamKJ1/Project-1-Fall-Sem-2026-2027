@@ -1,0 +1,17 @@
+Weighted ensemble metrics: {'MAE': 7671.467608918294, 'RMSE': 8964.306876577837, 'MAPE': 54.81734385667391, 'sMAPE': 35.27047608304863, 'R2': 0.7950436017291123}
+Stacking metrics: {'MAE': 958.4518834831335, 'RMSE': 1169.6764239853585, 'MAPE': 12.003896239260317, 'sMAPE': 10.857116338708362, 'R2': 0.9858503224216895}
+Weighted ensemble metrics: {'MAE': 7671.467608918294, 'RMSE': 8964.306876577837, 'MAPE': 54.81734385667391, 'sMAPE': 35.27047608304863, 'R2': 0.7950436017291123}
+Stacking metrics: {'MAE': 958.4518834831335, 'RMSE': 1169.6764239853585, 'MAPE': 12.003896239260317, 'sMAPE': 10.857116338708362, 'R2': 0.9858503224216895}
+Saved ensemble outputs:
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\plots\weighted_ensemble_actual_vs_pred.png
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\plots\stacking_actual_vs_pred.png
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\plots\ensemble_residual_distribution.png
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\plots\ensemble_residual_timeseries.png
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\plots\ensemble_metrics_comparison.png
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\predictions\ensemble_predictions.csv
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\ensemble_metrics.csv
+Saved:
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\week4_model_comparison.csv
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\predictions\week4_ensemble_predictions.csv
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\week4_run_config.json
+- c:\Users\shiva\OneDrive\Desktop\Project 1 (Sem-7)\Project-1-Fall-Sem-2026-2027\results\logs\week4_metrics_log.json
