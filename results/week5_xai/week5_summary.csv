@@ -1,0 +1,6 @@
+Component,Status,Number_of_Figures,Number_of_CSVs,Output_Folder
+SHAP,PASS,20,0,results\week5_xai\shap
+LIME,PASS,20,1,results\week5_xai\lime
+Integrated Gradients,PASS,40,1,results\week5_xai\integrated_gradients
+SVS,PASS,10,3,results\week5_xai\svs
+Temporal Drift,PASS,10,4,results\week5_xai\temporal

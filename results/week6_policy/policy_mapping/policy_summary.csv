@@ -1,0 +1,9 @@
+policy_category,feature_count,total_mean_abs_shap,average_mean_abs_shap,importance_source
+Historical Demand,11,16175.762150275577,1470.5238318432343,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)
+Calendar Effects,4,1253.4269865268489,313.3567466317122,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)
+Climate Policy,1,346.7379310669812,346.7379310669812,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)
+Renewable Energy,2,169.3704748962535,84.68523744812676,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)
+Grid Infrastructure,7,121.53876749891168,17.362681071273098,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)
+Economic Policy,1,117.13878673680384,117.13878673680384,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)
+Demand Management,0,0.0,0.0,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)
+Unclassified / Contextual,0,0.0,0.0,Week 5 SHAP-derived summary (quarterly_feature_importance.csv)

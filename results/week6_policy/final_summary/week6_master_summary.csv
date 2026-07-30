@@ -1,0 +1,7 @@
+Week,Part,Analysis Name,Status,Output Folder,Number of Files Generated
+Week 6,Part 1,Setup and Input Validation,Completed,results\week6_policy,70
+Week 6,Part 2,Policy Mapping,Completed,results\week6_policy\policy_mapping,12
+Week 6,Part 3,Scenario Analysis,Completed,results\week6_policy\scenario_analysis,19
+Week 6,Part 4,Policy Actionability,Completed,results\week6_policy\actionability,16
+Week 6,Part 5,Cross-Regional Validation,Completed,results\week6_policy\cross_regional_validation,12
+Week 6,Part 6,Ablation Study,Completed,results\week6_policy\ablation_study,11

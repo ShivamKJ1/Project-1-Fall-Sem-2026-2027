@@ -1,0 +1,9 @@
+Feature Group,Removed Features,Number of Features,RMSE,MAE,R²,MAPE,Accuracy Drop (%),Performance Change (%),Status
+Economic,gdp,1,1455.851322203182,876.0195470814858,0.993538593263332,3.0561284566031857,0.08063415621288834,6.8487798963537,Evaluated
+Climate,"temperature, solar_radiation, wind_speed",3,2339.6181740861603,1666.0886812076878,0.9833128180136723,7.395664848883402,1.1090320313785529,71.71076710369778,Evaluated
+Renewable,,0,,,,,,,Skipped: no matching features
+Grid Infrastructure,,0,,,,,,,Skipped: no matching features
+Demand Management,,0,,,,,,,Skipped: no matching features
+Calendar,"day_of_week, month, is_weekend",3,4162.836350594615,2864.1503263525865,0.9471710831831437,9.745023451899682,4.743776820606472,205.52157228260418,Evaluated
+Historical Demand,"energy_lag_1, energy_lag_7, energy_lag_30, rolling_mean_7, rolling_mean_30, lag_1, lag_24, lag_168, rolling_mean_24, rolling_mean_168, rolling_std_24",11,29893.91987978462,23935.28164675248,-1.7243240362582641,66.36267195107945,273.4138617063864,2093.993862395627,Evaluated
+Other,"country, hour",2,1403.091817888371,877.3372163612001,0.9939984253305744,3.7635763607467654,0.0343892203190774,2.9766203028569596,Evaluated

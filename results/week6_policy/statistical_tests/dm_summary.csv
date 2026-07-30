@@ -1,0 +1,5 @@
+baseline_model,comparison,dm_statistic,p_value,significant_at_0_05,better_model,mean_error_difference,mean_squared_error_difference,n_observations
+LSTM,LSTM vs XGBoost,15.854139481617526,1.3161808264949752e-56,True,XGBoost,3562.5071450684927,392785062.80769384,2190
+Stacking Ensemble,Stacking Ensemble vs XGBoost,17.104046869834157,1.3844811202790293e-65,True,XGBoost,33303.143170687064,1208570725.0791836,1095
+TFT,TFT vs XGBoost,15.84345736927742,1.5600246360602075e-56,True,XGBoost,5246.25942,264466690.860818,2190
+Weighted Ensemble,Weighted Ensemble vs XGBoost,15.02753042284525,4.847431676628604e-51,True,XGBoost,2380.317024292238,78282914.10555705,2190

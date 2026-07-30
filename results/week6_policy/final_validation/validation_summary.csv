@@ -1,0 +1,58 @@
+File,Status,Size (KB),Validation
+models/xgboost_best.pkl,File exists and is non-empty,836.83,PASS
+models/lstm_best.pth,File exists and is non-empty,225.55,PASS
+models/tft_best.ckpt,File exists and is non-empty,757.09,PASS
+models/stacking_meta.pkl,File exists and is non-empty,0.88,PASS
+results/week3_baselines.csv,CSV successfully read,0.48,PASS
+results/week4_model_comparison.csv,CSV successfully read,1.0,PASS
+results/ensemble_metrics.csv,CSV successfully read,0.25,PASS
+results/predictions/week4_ensemble_predictions.csv,CSV successfully read,168.86,PASS
+results/predictions/ensemble_predictions.csv,CSV successfully read,168.86,PASS
+results/week5_xai/week5_summary.csv,CSV successfully read,0.3,PASS
+results/week5_xai/week5_completion_report.md,Markdown title validated,0.61,PASS
+results/week5_xai/shap/shap_summary_plot.png,Image exists and is non-empty,407.98,PASS
+results/week5_xai/shap/shap_beeswarm_plot.png,Image exists and is non-empty,412.7,PASS
+results/week5_xai/shap/shap_global_feature_importance_bar.png,Image exists and is non-empty,211.38,PASS
+results/week5_xai/shap/shap_waterfall_representative_prediction.png,Image exists and is non-empty,416.24,PASS
+results/week5_xai/lime/lime_summary.csv,CSV successfully read,3.99,PASS
+results/week5_xai/integrated_gradients/integrated_gradients_summary.csv,CSV successfully read,2.91,PASS
+results/week5_xai/temporal/temporal_drift_summary.csv,CSV successfully read,0.31,PASS
+results/week5_xai/svs/svs_summary.csv,CSV successfully read,10.27,PASS
+results/week6_policy/policy_mapping/policy_feature_mapping.csv,CSV successfully read,3.11,PASS
+results/week6_policy/policy_mapping/policy_summary.csv,CSV successfully read,0.98,PASS
+results/week6_policy/policy_mapping/top20_policy_features.csv,CSV successfully read,2.41,PASS
+results/week6_policy/policy_mapping/policy_feature_importance_bar.png,Image exists and is non-empty,191.72,PASS
+results/week6_policy/policy_mapping/policy_category_heatmap.png,Image exists and is non-empty,269.35,PASS
+results/week6_policy/policy_mapping/policy_recommendations.md,Markdown title validated,3.16,PASS
+results/week6_policy/scenario_analysis/baseline_predictions.csv,CSV successfully read,1087.08,PASS
+results/week6_policy/scenario_analysis/scenario_predictions.csv,CSV successfully read,17771.3,PASS
+results/week6_policy/scenario_analysis/scenario_summary.csv,CSV successfully read,1.81,PASS
+results/week6_policy/scenario_analysis/scenario_statistics.csv,CSV successfully read,2.53,PASS
+results/week6_policy/scenario_analysis/scenario_comparison_heatmap.png,Image exists and is non-empty,391.07,PASS
+results/week6_policy/scenario_analysis/baseline_vs_scenario_forecast_comparison.png,Image exists and is non-empty,158.85,PASS
+results/week6_policy/scenario_analysis/scenario_analysis_report.md,Markdown title validated,3.12,PASS
+results/week6_policy/actionability/policy_actionability_scores.csv,CSV successfully read,0.84,PASS
+results/week6_policy/actionability/expert_scores.csv,CSV successfully read,0.27,PASS
+results/week6_policy/actionability/plots/policy_actionability_bar_chart.png,Image exists and is non-empty,120.93,PASS
+results/week6_policy/actionability/plots/expert_agreement_heatmap.png,Image exists and is non-empty,135.62,PASS
+results/week6_policy/actionability/actionability_report.md,Markdown title validated,2.87,PASS
+results/week6_policy/cross_regional_validation/cross_regional_validation.csv,CSV successfully read,0.2,PASS
+results/week6_policy/cross_regional_validation/prediction_vs_actual_india.png,Image exists and is non-empty,40.3,PASS
+results/week6_policy/cross_regional_validation/prediction_vs_actual_europe.png,Image exists and is non-empty,338.78,PASS
+results/week6_policy/cross_regional_validation/regional_performance_comparison.png,Image exists and is non-empty,67.86,PASS
+results/week6_policy/cross_regional_validation/cross_regional_validation.md,Markdown title validated,2.18,PASS
+results/week6_policy/ablation_study/ablation_results.csv,CSV successfully read,1.17,PASS
+results/week6_policy/ablation_study/ablation_summary.csv,CSV successfully read,0.24,PASS
+results/week6_policy/ablation_study/accuracy_drop_by_feature_group.png,Image exists and is non-empty,79.02,PASS
+results/week6_policy/ablation_study/feature_group_importance_ranking.png,Image exists and is non-empty,78.92,PASS
+results/week6_policy/ablation_study/ablation_report.md,Markdown title validated,2.27,PASS
+results/week6_policy/statistical_tests/dm_test_results.csv,CSV successfully read,1.51,PASS
+results/week6_policy/statistical_tests/dm_summary.csv,CSV successfully read,0.65,PASS
+results/week6_policy/statistical_tests/dm_statistics_bar_chart.png,Image exists and is non-empty,105.18,PASS
+results/week6_policy/statistical_tests/significance_heatmap.png,Image exists and is non-empty,65.9,PASS
+results/week6_policy/statistical_tests/p_value_comparison.png,Image exists and is non-empty,95.42,PASS
+results/week6_policy/statistical_tests/dm_report.md,Markdown title validated,1.59,PASS
+results/week6_policy/final_summary/week6_master_summary.csv,CSV successfully read,0.56,PASS
+results/week6_policy/final_summary/week6_completion_report.csv,CSV successfully read,0.13,PASS
+results/week6_policy/final_summary/week6_completion_status.png,Image exists and is non-empty,166.71,PASS
+results/week6_policy/final_summary/week6_final_report.md,Markdown title validated,1.03,PASS
